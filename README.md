@@ -98,15 +98,16 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 
 | Project | What I built | Stack |
 |---|---|---|
-| **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js (SSR) · Framer Motion |
+| **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js |
 | **[Sienna Art Studio](https://siennaartstudio.shop)** 🇺🇸 | Shopify theme redesign + admin panel for bulk uploads | Shopify · Liquid · Next.js |
-| **[Vision Detail](https://visiondetail.com.tr)** | Product catalogue with a custom glass-style UI | JS · Next.js · Firebase |
-| **[NİP Mimarlık](https://nipmimarlik.com)** | Architecture studio site + brand guidelines | JS · Next.js · Firebase |
-| **[K2 Hukuk](https://k2hukuk.com)** | Law firm site, domain & company e-mail setup | JS · Next.js · Firebase |
-| **[Postacılar Yapı](https://postacilaryapi.com)** | Construction company, residential projects showcase | JS · Next.js · Firebase |
-| **[Ekin Nohutçu](https://ekinnohutcu.com)** | Portfolio for a game developer & PM | JS · Next.js · Firebase |
-| 🚧 **[Soft Tension Lab](https://soft-tension-lab-website.web.app)** | Editorial, animated studio site (in progress) | JS · Next.js · Firebase |
-| 🚧 **[Dentilion](https://dentilion-web-site.web.app)** | Dental clinic site with appointment requests (in progress) | JS · Next.js · Firebase |
+| **[Vision Detail](https://visiondetail.com.tr)** 🇹🇷 | Product catalogue with a custom glass-style UI | JS · Next.js · Firebase |
+| **[NİP Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js · Firebase |
+| **[K2 Hukuk](https://k2hukuk.com)** 🇹🇷 | Law firm site, domain & company e-mail setup | JS · Next.js · Firebase |
+| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js · Firebase |
+| **[Ekin Nohutçu](https://ekinnohutcu.com)** 🇹🇷 | Portfolio for a game developer & PM | JS · Next.js · Firebase |
+| **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js (SSR) · Framer Motion |
+| 🚧 **[Soft Tension Lab](https://soft-tension-lab-website.web.app)** 🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js · Firebase |
+| 🚧 **[Dentilion](https://dentilion-web-site.web.app)** 🇹🇷 | Dental clinic site with appointment requests (in progress) | JS · Next.js · Firebase |
 
 ---
 
