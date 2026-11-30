@@ -91,23 +91,23 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 | **[KızlarSoruyor Ads](https://reklam.kizlarsoruyor.com)** | Interactive ad models for Koton, Amazon, Samsung, Pandora, Lenovo, Philips, Arçelik +7 more, plus the showcase site | TS · Next.js · Redux |
 | **[PınarOnline](https://www.pinaronline.com)** | Led the front end for 1+ year, first page to launch, owned deployments | Next.js · Redux · AWS |
 | **[Unishop](https://www.unishopturkiye.com)** | Unilever's store: home, profile and support pages | TS · Next.js · Redux |
-| **Beymen Admin Panels** | Set up the architecture and led merchant + admin panels for 8 months | TS · React · RTK |
 | **[Lightnift](https://lightnift.com)** | NFT analytics SPA with live collection data | Next.js · RTK · Sass |
+| **Beymen Admin Panels** | Set up the architecture and led merchant + admin panels for 8 months | TS · React · RTK |
 
 ### 🌐 Freelance: built end to end
 
 | Project | What I built | Stack |
 |---|---|---|
-| **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js |
 | **[Sienna Art Studio](https://siennaartstudio.shop)** 🇺🇸 | Shopify theme redesign + admin panel for bulk uploads | Shopify · Liquid · Next.js |
 | **[Vision Detail](https://visiondetail.com.tr)** 🇹🇷 | Product catalogue with a custom glass-style UI | JS · Next.js · Firebase |
 | **[NİP Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js · Firebase |
 | **[K2 Hukuk](https://k2hukuk.com)** 🇹🇷 | Law firm site, domain & company e-mail setup | JS · Next.js · Firebase |
-| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js · Firebase |
+| **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js |
 | **[Ekin Nohutçu](https://ekinnohutcu.com)** 🇹🇷 | Portfolio for a game developer & PM | JS · Next.js · Firebase |
+| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js · Firebase |
 | **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js (SSR) · Framer Motion |
-| 🚧 **[Soft Tension Lab](https://soft-tension-lab-website.web.app)** 🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js · Firebase |
-| 🚧 **[Dentilion](https://dentilion-web-site.web.app)** 🇹🇷 | Dental clinic site with appointment requests (in progress) | JS · Next.js · Firebase |
+| 🚧&nbsp;**[Soft&nbsp;Tension&nbsp;Lab](https://soft-tension-lab-website.web.app)**&nbsp;🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js · Firebase |
+| 🚧&nbsp;**[Dentilion](https://dentilion-web-site.web.app)**&nbsp;🇹🇷 | Dental clinic site with appointment requests (in progress) | JS · Next.js · Firebase |
 
 ---
 
@@ -176,12 +176,3 @@ flowchart LR
 If you need a site built from idea to deployment, <a href="https://linkedin.com/in/ata-bayraktar" target="_blank" rel="noopener noreferrer">let's talk</a>.
 
 </div>
-
-<!--
-  Optional: GitHub stats. Replace YOUR_USERNAME and paste above the closing section.
-
-  <p align="center">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent" />
-  </p>
--->
