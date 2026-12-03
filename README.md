@@ -6,9 +6,7 @@
 
 <br/>
 
-<a href="https://atabayraktar.com" title="atabayraktar.com"><img src="https://img.shields.io/badge/%E2%96%B8%20PORTFOLIO-atabayraktar.com%20%E2%86%97-9D4EDD?style=for-the-badge&labelColor=0a0a0a" height="36" alt="Portfolio: atabayraktar.com" /></a>
-
-<sub><code>ascii · webgl · en / tr</code></sub>
+<a href="https://atabayraktar.com" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-atabayraktar.com-9D4EDD?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a1a" alt="Portfolio: atabayraktar.com" /></a>
 
 <br/>
 
@@ -89,7 +87,7 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 
 ---
 
-### 🏢 Selected work: brands & products
+### 🏢 Professional projects
 
 | Project | What I did | Stack |
 |---|---|---|
@@ -100,7 +98,7 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 | **[Lightnift](https://lightnift.com)** | NFT analytics SPA with live collection data | Next.js · RTK · Sass |
 | **Beymen Admin Panels** | Set up the architecture and led merchant + admin panels for 8 months | TS · React · RTK |
 
-### 🌐 Freelance: built end to end
+### 🌐 Freelance projects
 
 | Project | What I built | Stack |
 |---|---|---|
