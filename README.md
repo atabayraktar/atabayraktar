@@ -6,14 +6,11 @@
 
 <br/>
 
-<a href="https://atabayraktar.com" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-atabayraktar.com-9D4EDD?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a1a" alt="Portfolio: atabayraktar.com" /></a>
-
-<br/>
-
+<a href="https://atabayraktar.com" title="Portfolio"><img src="https://atabayraktar.com/apple-icon.png" width="44" alt="Portfolio" /></a>&nbsp;
 <a href="https://linkedin.com/in/ata-bayraktar" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:atabayraktar17@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Email" /></a>
 
-<sub>📍 Çanakkale, Türkiye</sub>
+<a href="https://atabayraktar.com"><b>atabayraktar.com</b></a> &nbsp;·&nbsp; <sub>📍 Çanakkale, Türkiye</sub>
 
 </div>
 
