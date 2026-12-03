@@ -6,6 +6,10 @@
 
 <br/>
 
+🌐 **Portfolio: [atabayraktar.com](https://atabayraktar.com)**
+
+<br/>
+
 <a href="https://linkedin.com/in/ata-bayraktar" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:atabayraktar17@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Email" /></a>
 
