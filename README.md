@@ -6,7 +6,9 @@
 
 <br/>
 
-🌐 **Portfolio: [atabayraktar.com](https://atabayraktar.com)**
+<a href="https://atabayraktar.com" title="atabayraktar.com"><img src="https://img.shields.io/badge/%E2%96%B8%20PORTFOLIO-atabayraktar.com%20%E2%86%97-9D4EDD?style=for-the-badge&labelColor=0a0a0a" height="36" alt="Portfolio: atabayraktar.com" /></a>
+
+<sub><code>ascii · webgl · en / tr</code></sub>
 
 <br/>
 
@@ -112,6 +114,12 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 | **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js (SSR) · Framer Motion |
 | 🚧&nbsp;**[Soft&nbsp;Tension&nbsp;Lab](https://soft-tension-lab-website.web.app)**&nbsp;🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js · Firebase |
 | 🚧&nbsp;**[Dentilion](https://dentilion-web-site.web.app)**&nbsp;🇹🇷 | Dental clinic site with appointment requests (in progress) | JS · Next.js · Firebase |
+
+### 🧪 Personal projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[atabayraktar.com](https://atabayraktar.com)** | My portfolio: minimal mono design on pure black, a live WebGL ASCII background, EN / TR, fully static | TS · Next.js 16 · WebGL · Firebase |
 
 ---
 
