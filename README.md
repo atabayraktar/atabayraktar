@@ -58,6 +58,7 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
   <img src="https://skillicons.dev/icons?i=firebase" width="44" title="Firebase" alt="Firebase" />
   <img src="https://skillicons.dev/icons?i=aws" width="44" title="AWS" alt="AWS" />
   <img src="https://skillicons.dev/icons?i=vercel" width="44" title="Vercel" alt="Vercel" />
+  <img src="https://skillicons.dev/icons?i=cloudflare" width="44" title="Cloudflare Workers" alt="Cloudflare" />
   <img src="https://cdn.simpleicons.org/shopify/95BF47" width="44" title="Shopify" alt="Shopify" />
 </p>
 
@@ -99,22 +100,22 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 
 | Project | What I built | Stack |
 |---|---|---|
-| **[Sienna Art Studio](https://siennaartstudio.shop)** 🇺🇸 | Shopify theme redesign + admin panel for bulk uploads | Shopify · Liquid · Next.js |
-| **[Vision Detail](https://visiondetail.com.tr)** 🇹🇷 | Product catalogue with a custom glass-style UI | JS · Next.js · Firebase |
-| **[NİP Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js · Firebase |
-| **[K2 Hukuk](https://k2hukuk.com)** 🇹🇷 | Law firm site, domain & company e-mail setup | JS · Next.js · Firebase |
-| **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js |
-| **[Ekin Nohutçu](https://ekinnohutcu.com)** 🇹🇷 | Portfolio for a game developer & PM | JS · Next.js · Firebase |
-| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js · Firebase |
-| **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js (SSR) · Framer Motion |
-| 🚧&nbsp;**[Soft&nbsp;Tension&nbsp;Lab](https://soft-tension-lab-website.web.app)**&nbsp;🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js · Firebase |
-| 🚧&nbsp;**[Dentilion](https://dentilion-web-site.web.app)**&nbsp;🇹🇷 | Dental clinic site with appointment requests (in progress) | JS · Next.js · Firebase |
+| **[Sienna Art Studio](https://siennaartstudio.shop)** 🇺🇸 | Shopify theme redesign + admin panel for bulk uploads | Shopify · Liquid · Next.js 16 · Cloudflare |
+| **[Vision Detail](https://visiondetail.com.tr)** 🇹🇷 | Product catalogue with a custom glass-style UI | JS · Next.js 14 · Sass · Firebase |
+| **[NİP Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js 14 · Sass · Firebase |
+| **[K2 Hukuk](https://k2hukuk.com)** 🇹🇷 | Law firm site, domain & company e-mail setup | JS · Next.js 16 · Sass · Firebase |
+| **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js 14 · Sass · Firebase |
+| **[Ekin Nohutçu](https://ekinnohutcu.com)** 🇹🇷 | Portfolio for a game developer & PM | JS · Next.js · Sass · Firebase |
+| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js 11 · Sass · Swiper · Firebase |
+| **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js 12 (SSR) · Framer Motion · Locomotive Scroll |
+| **[Dentilion](https://canakkaledis.net)** 🇹🇷 | Dental clinic redesign: TR / EN / DE, light & dark theme, booking modal, before/after gallery, local SEO | TS · Next.js 16 · Tailwind 4 · Firebase |
+| 🚧&nbsp;**[Soft&nbsp;Tension&nbsp;Lab](https://soft-tension-lab-website.web.app)**&nbsp;🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js 15 · Sass · Firebase |
 
 ### 🧪 Personal projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[atabayraktar.com](https://atabayraktar.com)** | My portfolio: minimal mono design on pure black, a live WebGL ASCII background, EN / TR, fully static | TS · Next.js 16 · WebGL · Firebase |
+| **[atabayraktar.com](https://atabayraktar.com)** | My portfolio: minimal mono design on pure black, a live WebGL ASCII background, EN / TR, fully static | TS · Next.js 16 · Tailwind 4 · WebGL · Firebase |
 
 ---
 
