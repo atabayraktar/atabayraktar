@@ -26,7 +26,6 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 - 🤖 &nbsp;Focused on: agent loops, custom skills and getting production-grade output from AI
 - 🔐 &nbsp;Certified: ISO/IEC 27001 & 27701 (2026)
 - 💬 &nbsp;Ask me about: React, Next.js, TypeScript, Claude Code workflows
-- ⚡ &nbsp;Fun fact: *Bleach* the anime got its name from Nirvana's *Bleach* album
 
 ---
 
