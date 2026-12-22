@@ -101,13 +101,13 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 |---|---|---|
 | **[Sienna Art Studio](https://siennaartstudio.shop)** 🇺🇸 | Shopify theme redesign + admin panel for bulk uploads | Shopify · Liquid · Next.js 16 · Cloudflare |
 | **[Vision Detail](https://visiondetail.com.tr)** 🇹🇷 | Product catalogue with a custom glass-style UI | JS · Next.js 14 · Sass · Firebase |
-| **[NİP Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js 14 · Sass · Firebase |
+| **[nip Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js 14 · Sass · Firebase |
 | **[K2 Hukuk](https://k2hukuk.com)** 🇹🇷 | Law firm site, domain & company e-mail setup | JS · Next.js 16 · Sass · Firebase |
+| **[Dentilion](https://canakkaledis.net)** 🇹🇷 | Dental clinic redesign: TR / EN / DE, light & dark theme, booking modal, before/after gallery, local SEO | TS · Next.js 16 · Tailwind 4 · Firebase |
+| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js 11 · Sass · Swiper · Firebase |
 | **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js 14 · Sass · Firebase |
 | **[Ekin Nohutçu](https://ekinnohutcu.com)** 🇹🇷 | Portfolio for a game developer & PM | JS · Next.js · Sass · Firebase |
-| **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js 11 · Sass · Swiper · Firebase |
 | **[Rightsoft](https://www.rightsoft.co.uk)** 🇬🇧 | Software company site, locomotive scroll & heavy motion | JS · Next.js 12 (SSR) · Framer Motion · Locomotive Scroll |
-| **[Dentilion](https://canakkaledis.net)** 🇹🇷 | Dental clinic redesign: TR / EN / DE, light & dark theme, booking modal, before/after gallery, local SEO | TS · Next.js 16 · Tailwind 4 · Firebase |
 | 🚧&nbsp;**[Soft&nbsp;Tension&nbsp;Lab](https://soft-tension-lab-website.web.app)**&nbsp;🇹🇷 | Editorial, animated studio site (in progress) | JS · Next.js 15 · Sass · Firebase |
 
 ### 🧪 Personal projects
