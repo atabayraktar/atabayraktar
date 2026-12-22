@@ -103,7 +103,7 @@ Over the past year I moved from **front-end to full-stack**. I now build with **
 | **[Vision Detail](https://visiondetail.com.tr)** 🇹🇷 | Product catalogue with a custom glass-style UI | JS · Next.js 14 · Sass · Firebase |
 | **[nip Mimarlık](https://nipmimarlik.com)** 🇹🇷 | Architecture studio site + brand guidelines | JS · Next.js 14 · Sass · Firebase |
 | **[K2 Hukuk](https://k2hukuk.com)** 🇹🇷 | Law firm site, domain & company e-mail setup | JS · Next.js 16 · Sass · Firebase |
-| **[Dentilion](https://canakkaledis.net)** 🇹🇷 | Dental clinic redesign: TR / EN / DE, light & dark theme, booking modal, before/after gallery, local SEO | TS · Next.js 16 · Tailwind 4 · Firebase |
+| **[Dentilion](https://canakkaledis.net)** 🇹🇷 | Dental clinic site redesign with online booking & before/after gallery | TS · Next.js 16 · Tailwind 4 · Firebase |
 | **[Postacılar Yapı](https://postacilaryapi.com)** 🇹🇷 | Construction company, residential projects showcase | JS · Next.js 11 · Sass · Swiper · Firebase |
 | **[Gizem Sınmaz](https://pskgizemsinmaz.com)** 🇹🇷 | Clinical psychologist's practice site, WhatsApp & pre-consultation form, local SEO | JS · Next.js 14 · Sass · Firebase |
 | **[Ekin Nohutçu](https://ekinnohutcu.com)** 🇹🇷 | Portfolio for a game developer & PM | JS · Next.js · Sass · Firebase |
